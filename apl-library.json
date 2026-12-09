@@ -1,20 +1,20 @@
 {
-  "name": "webassets",
-  "package": "webassets",
-  "version": "1.0.0",
-  "title": "مكتبة webassets — مكتبة webassets للغة APL للغة APL",
-  "description": "مكتبة webassets للغة APL. كلمات عربية للغة APL تلف حزمة webassets.",
-  "entry": "webassets_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "webassets"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "webassets"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-webassets"
+ "name": "webassets",
+ "package": "webassets",
+ "version": "1.0.0",
+ "title": "مكتبة webassets للغة APL",
+ "description": "مكتبة webassets للغة APL. كلمات عربية للغة APL تلف حزمة webassets.",
+ "entry": "webassets_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "webassets"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "webassets"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-webassets"
 }
